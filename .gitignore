@@ -1,0 +1,15 @@
+﻿build/
+out/
+releases/
+.vs/
+*.pdb
+*.dll
+*.lib
+*.exp
+*.obj
+*.ilk
+*.zip
+*.log
+CMakeUserPresets.json
+__pycache__/
+*.pyc

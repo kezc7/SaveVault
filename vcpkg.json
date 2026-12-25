@@ -1,0 +1,12 @@
+{
+  "name": "savevault",
+  "version-semver": "1.0.0",
+  "description": "Native Papyrus-gated safe autosaver, binary .ess/.skse integrity watchdog, and per-plugin co-save bloat forensics engine",
+  "license": "GPL-3.0-or-later",
+  "dependencies": [
+    "commonlibsse-ng",
+    "nlohmann-json",
+    "spdlog",
+    "catch2"
+  ]
+}
